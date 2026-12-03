@@ -12,7 +12,6 @@ const DEMO_LABEL = {
 const DEGREES = 180 / Math.PI;
 const HORIZONTAL_FOCUS_DEG = 10;
 const NOD_HORIZONTAL_DEG = 15;
-const VERTICAL_FOCUS_DEG = 12;
 const NOD_DOWN_DEG = 2.0;
 const NOD_UP_DEG = 1.5;
 const NOD_LIMIT_SEC = 1.5;
@@ -72,6 +71,7 @@ export class ClearLabelMain extends BaseScriptComponent {
 
         if (this.focused && !focused) {
             this.detailUI.hideDetail();
+            this.resetNods();
         }
         this.focused = focused;
         this.outline.enabled = focused;
@@ -99,12 +99,9 @@ export class ClearLabelMain extends BaseScriptComponent {
         const clampedHorizDot = Math.max(-1, Math.min(1, rawHorizDot));
         const yawDiffDeg = Math.acos(clampedHorizDot) * DEGREES;
 
-        const prodPitchDeg = Math.atan2(toProduct.y, prodHorizLen) * DEGREES;
-        const pitchDiffDeg = Math.abs(viewPitchDeg - prodPitchDeg);
-
         const horizontalOk = yawDiffDeg <= HORIZONTAL_FOCUS_DEG;
         const nodHorizontalOk = yawDiffDeg <= NOD_HORIZONTAL_DEG;
-        const focused = horizontalOk && pitchDiffDeg <= VERTICAL_FOCUS_DEG;
+        const focused = horizontalOk;
         return { focused, nodHorizontalOk, viewPitchDeg };
     }
 

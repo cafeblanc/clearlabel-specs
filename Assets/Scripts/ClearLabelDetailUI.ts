@@ -31,6 +31,7 @@ const ROW_WIDTH = PANEL_WIDTH - 2 * SIDE_PADDING;
 @component
 export class ClearLabelDetailUI extends BaseScriptComponent {
     private labels: ElementContent[] = [];
+    private layout: FlexLayout | null = null;
     private data: ProductLabel | null = null;
     private ready = false;
 
@@ -51,6 +52,7 @@ export class ClearLabelDetailUI extends BaseScriptComponent {
         const position = contentHost.getTransform().getLocalPosition();
         contentHost.getTransform().setLocalPosition(new vec3(position.x, position.y, 0.55));
         const layout = contentHost.createComponent(FlexLayout.getTypeName()) as FlexLayout;
+        this.layout = layout;
         layout.width = PANEL_WIDTH;
         layout.height = PANEL_HEIGHT;
         layout.direction = FlexDirection.Column;
@@ -123,6 +125,7 @@ export class ClearLabelDetailUI extends BaseScriptComponent {
             ROWS.forEach((row, index) => {
                 this.labels[index].text = row.prefix + data[row.key];
             });
+            this.layout?.refreshChildren();
         }
     }
 }
