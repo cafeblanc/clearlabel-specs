@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/d84598d0-938e-4259-b2b0-6cf6755fea19>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> cfdf1d2f-ca82-41db-b005-e21e1009aaa8
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> cfdf1d2f-ca82-41db-b005-e21e1009aaa8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> bc8ce11f-598d-43f9-87e0-27e94378fc58
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/bc8ce11f-598d-43f9-87e0-27e94378fc58>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: a090d2a5-ec5e-4d7e-817e-7b95dc76a2b2
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    camera: false
+    detailUI: false
+    outline: false
+    product: false
+    readUI: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - camera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
+      product: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      outline: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      readUI: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      detailUI: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Component.Camera camera
+    - // @input SceneObject product
+    - // @input SceneObject outline
+    - // @input AssignableType_1 readUI
+    - // @input AssignableType_2 detailUI

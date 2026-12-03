@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/ae299721-a863-455e-b1ac-f5c7251a9d52>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> b3594c46-e19b-4491-9040-8571885b6146
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> b3594c46-e19b-4491-9040-8571885b6146
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 4e7496d2-bc6e-4d88-915c-909648076628
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/4e7496d2-bc6e-4d88-915c-909648076628>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 17c54321-d463-42c5-87bb-556a7d7c9d2e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    buttonText: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - buttonText: Read
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string buttonText = "Read" {"hint":"Text shown on the backup reading control."}'
